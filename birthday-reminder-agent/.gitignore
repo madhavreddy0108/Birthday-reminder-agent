@@ -1,0 +1,28 @@
+# Python cache files — not needed in the repo
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environment — never upload to GitHub
+venv/
+.venv/
+env/
+
+# CRITICAL: Secret files — never upload these
+.env
+secrets.toml
+*.key
+*.pem
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.idea/
+.vscode/
+*.swp
